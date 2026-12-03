@@ -1,23 +1,23 @@
 class Solution {
     public void moveZeroes(int[] nums) {
-        int j=-1;
+        int y=-1;
         for(int i=0;i<nums.length;i++){
             if(nums[i]==0){
-                j=i;
+                y=i;
                 break;
             }
         }
-        if(j==-1) return;
-        for(int i=j+1;i<nums.length;i++){
-            if(nums[i]!=0){
-                swap(nums,i,j);
-                j++;
+        if(y==-1) return;
+        for(int x=y+1;x<nums.length;x++){
+            if(nums[x]!=0){
+                swap(nums,x,y);
+                y++;
             }
         }
     }
-    void swap(int[] arr, int i, int j){
-        int temp=arr[i];
-        arr[i]=arr[j];
-        arr[j]=temp;
+    void swap(int[] nums, int x, int y){
+        int temp=nums[x];
+        nums[x]=nums[y];
+        nums[y]=temp;
     }
 }
