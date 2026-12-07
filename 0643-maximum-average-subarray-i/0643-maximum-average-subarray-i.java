@@ -8,12 +8,6 @@ class Solution {
             }
             return maxavg;
         }
-        if(nums.length<=k || k==1 && nums.length>k){
-            for(int i=0;i<nums.length;i++){
-                sum+=nums[i];
-            }
-            return sum/k;
-        }
         for(int i=0;i<k;i++){
             sum+=nums[i];
         }
